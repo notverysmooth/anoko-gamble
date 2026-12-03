@@ -1,0 +1,751 @@
+{
+  "schemaVersion": 1,
+  "packageVersion": "1.2.2",
+  "units": "source pixels",
+  "assets": [
+    {
+      "id": "dealer_ready",
+      "label": "딜러 준비",
+      "file": "assets/dealer_reactions_a.png",
+      "sourceRect": [
+        0,
+        0,
+        623,
+        631
+      ],
+      "kind": "event_pose",
+      "anchors": {
+        "head": null,
+        "eyes": null
+      },
+      "animation": "static",
+      "placement": "contain-bottom"
+    },
+    {
+      "id": "entry_hide_phone",
+      "label": "폰 숨기기",
+      "file": "assets/dealer_reactions_a.png",
+      "sourceRect": [
+        623,
+        0,
+        623,
+        631
+      ],
+      "kind": "event_pose",
+      "anchors": {
+        "head": null,
+        "eyes": null
+      },
+      "animation": "static",
+      "placement": "contain-bottom"
+    },
+    {
+      "id": "thinking_peek",
+      "label": "서류 너머 힐끔",
+      "file": "assets/dealer_reactions_a.png",
+      "sourceRect": [
+        0,
+        631,
+        623,
+        632
+      ],
+      "kind": "event_pose",
+      "anchors": {
+        "head": null,
+        "eyes": null
+      },
+      "animation": "static",
+      "placement": "contain-bottom"
+    },
+    {
+      "id": "player_blackjack",
+      "label": "블랙잭 · 칩 지급",
+      "file": "assets/dealer_reactions_a.png",
+      "sourceRect": [
+        623,
+        631,
+        623,
+        632
+      ],
+      "kind": "event_pose",
+      "anchors": {
+        "head": null,
+        "eyes": null
+      },
+      "animation": "static",
+      "placement": "contain-bottom"
+    },
+    {
+      "id": "player_bust",
+      "label": "플레이어 버스트",
+      "file": "assets/dealer_reactions_b.png",
+      "sourceRect": [
+        0,
+        0,
+        623,
+        630
+      ],
+      "kind": "event_pose",
+      "anchors": {
+        "head": null,
+        "eyes": null
+      },
+      "animation": "static",
+      "placement": "contain-bottom"
+    },
+    {
+      "id": "dealer_bust",
+      "label": "딜러 버스트",
+      "file": "assets/dealer_reactions_b.png",
+      "sourceRect": [
+        623,
+        0,
+        624,
+        630
+      ],
+      "kind": "event_pose",
+      "anchors": {
+        "head": null,
+        "eyes": null
+      },
+      "animation": "static",
+      "placement": "contain-bottom"
+    },
+    {
+      "id": "serious_tie",
+      "label": "연승 · 진지 모드",
+      "file": "assets/dealer_reactions_b.png",
+      "sourceRect": [
+        0,
+        630,
+        623,
+        631
+      ],
+      "kind": "event_pose",
+      "anchors": {
+        "head": null,
+        "eyes": null
+      },
+      "animation": "static",
+      "placement": "contain-bottom"
+    },
+    {
+      "id": "paperwork_dispute",
+      "label": "서류 항의",
+      "file": "assets/dealer_reactions_b.png",
+      "sourceRect": [
+        623,
+        630,
+        624,
+        631
+      ],
+      "kind": "event_pose",
+      "anchors": {
+        "head": null,
+        "eyes": null
+      },
+      "animation": "static",
+      "placement": "contain-bottom"
+    },
+    {
+      "id": "scene_coin_buy",
+      "label": "금화 자랑",
+      "file": "assets/sprites/coin-bar-stamp.png",
+      "sourceRect": [
+        0,
+        0,
+        362,
+        362
+      ],
+      "kind": "scene_animation",
+      "playMode": "once",
+      "reducedFrame": 3,
+      "frameRects": [
+        [
+          0,
+          0,
+          362,
+          362
+        ],
+        [
+          362,
+          0,
+          362,
+          362
+        ],
+        [
+          724,
+          0,
+          362,
+          362
+        ],
+        [
+          1086,
+          0,
+          362,
+          362
+        ]
+      ],
+      "durationsMs": [
+        120,
+        120,
+        150,
+        320
+      ],
+      "placement": "contain-bottom",
+      "sourceVersion": "1.2.2"
+    },
+    {
+      "id": "scene_bar_exchange",
+      "label": "금괴 내려놓기",
+      "file": "assets/sprites/coin-bar-stamp.png",
+      "sourceRect": [
+        0,
+        362,
+        362,
+        362
+      ],
+      "kind": "scene_animation",
+      "playMode": "once",
+      "reducedFrame": 3,
+      "frameRects": [
+        [
+          0,
+          362,
+          362,
+          362
+        ],
+        [
+          362,
+          362,
+          362,
+          362
+        ],
+        [
+          724,
+          362,
+          362,
+          362
+        ],
+        [
+          1086,
+          362,
+          362,
+          362
+        ]
+      ],
+      "durationsMs": [
+        120,
+        120,
+        150,
+        320
+      ],
+      "placement": "contain-bottom",
+      "sourceVersion": "1.2.2"
+    },
+    {
+      "id": "scene_bond_stamp",
+      "label": "채권 도장",
+      "file": "assets/sprites/coin-bar-stamp.png",
+      "sourceRect": [
+        0,
+        724,
+        362,
+        362
+      ],
+      "kind": "scene_animation",
+      "playMode": "once",
+      "reducedFrame": 3,
+      "frameRects": [
+        [
+          0,
+          724,
+          362,
+          362
+        ],
+        [
+          362,
+          724,
+          362,
+          362
+        ],
+        [
+          724,
+          724,
+          362,
+          362
+        ],
+        [
+          1086,
+          724,
+          362,
+          362
+        ]
+      ],
+      "durationsMs": [
+        120,
+        120,
+        150,
+        320
+      ],
+      "placement": "contain-bottom",
+      "sourceVersion": "1.2.2"
+    },
+    {
+      "id": "scene_vault_tier",
+      "label": "금고 열기",
+      "file": "assets/sprites/vault-review.png",
+      "sourceRect": [
+        0,
+        0,
+        444,
+        444
+      ],
+      "kind": "scene_animation",
+      "playMode": "once",
+      "reducedFrame": 3,
+      "frameRects": [
+        [
+          0,
+          0,
+          444,
+          444
+        ],
+        [
+          444,
+          0,
+          443,
+          444
+        ],
+        [
+          887,
+          0,
+          443,
+          444
+        ],
+        [
+          1330,
+          0,
+          444,
+          444
+        ]
+      ],
+      "durationsMs": [
+        120,
+        120,
+        150,
+        320
+      ],
+      "placement": "contain-bottom",
+      "sourceVersion": "1.2.2"
+    },
+    {
+      "id": "scene_review_calc",
+      "label": "계산기 복기",
+      "file": "assets/sprites/vault-review.png",
+      "sourceRect": [
+        0,
+        444,
+        444,
+        443
+      ],
+      "kind": "scene_animation",
+      "playMode": "once",
+      "reducedFrame": 3,
+      "frameRects": [
+        [
+          0,
+          444,
+          444,
+          443
+        ],
+        [
+          444,
+          444,
+          443,
+          443
+        ],
+        [
+          887,
+          444,
+          443,
+          443
+        ],
+        [
+          1330,
+          444,
+          444,
+          443
+        ]
+      ],
+      "durationsMs": [
+        120,
+        120,
+        150,
+        320
+      ],
+      "placement": "contain-bottom",
+      "sourceVersion": "1.2.2"
+    },
+    {
+      "id": "hat_dealer",
+      "label": "딜러 모자",
+      "file": "assets/dealer/props/cosmetics.png",
+      "sourceRect": [
+        24,
+        140,
+        670,
+        480
+      ],
+      "kind": "prop",
+      "slot": "head",
+      "attachmentAnchor": null
+    },
+    {
+      "id": "glasses_black",
+      "label": "월루 선글라스",
+      "file": "assets/dealer/props/cosmetics.png",
+      "sourceRect": [
+        740,
+        244,
+        740,
+        292
+      ],
+      "kind": "prop",
+      "slot": "eyes",
+      "attachmentAnchor": null
+    },
+    {
+      "id": "mug_gold",
+      "label": "황금 머그",
+      "file": "assets/dealer/props/cosmetics.png",
+      "sourceRect": [
+        1560,
+        124,
+        575,
+        504
+      ],
+      "kind": "prop",
+      "slot": "desk",
+      "attachmentAnchor": null
+    },
+    {
+      "id": "back_navy",
+      "label": "남색 카드",
+      "file": "assets/cardbacks_source.png",
+      "sourceRect": [
+        112,
+        556,
+        288,
+        400
+      ],
+      "kind": "card_back",
+      "displayAspect": [
+        5,
+        7
+      ],
+      "clipCornerRadiusPx": 28,
+      "edgeReviewRequired": true
+    },
+    {
+      "id": "back_burgundy",
+      "label": "뿔 장식 카드",
+      "file": "assets/cardbacks_source.png",
+      "sourceRect": [
+        624,
+        556,
+        288,
+        400
+      ],
+      "kind": "card_back",
+      "displayAspect": [
+        5,
+        7
+      ],
+      "clipCornerRadiusPx": 28,
+      "edgeReviewRequired": true
+    },
+    {
+      "id": "back_emerald",
+      "label": "커피 카드",
+      "file": "assets/cardbacks_source.png",
+      "sourceRect": [
+        1136,
+        556,
+        288,
+        400
+      ],
+      "kind": "card_back",
+      "displayAspect": [
+        5,
+        7
+      ],
+      "clipCornerRadiusPx": 28,
+      "edgeReviewRequired": true
+    },
+    {
+      "id": "felt_green",
+      "label": "녹색 테이블",
+      "file": "assets/table_felt.png",
+      "sourceRect": [
+        0,
+        0,
+        1536,
+        1024
+      ],
+      "kind": "background",
+      "variants": {
+        "felt_wine": "implement background-only color treatment",
+        "felt_midnight": "implement background-only color treatment"
+      }
+    },
+    {
+      "id": "legacy_idle",
+      "label": "기존 대기",
+      "file": "assets/dealer/idle.png",
+      "sourceRect": [
+        0,
+        0,
+        543,
+        724
+      ],
+      "kind": "legacy_animation",
+      "frameRects": [
+        [
+          0,
+          0,
+          543,
+          724
+        ],
+        [
+          543,
+          0,
+          543,
+          724
+        ],
+        [
+          1086,
+          0,
+          543,
+          724
+        ],
+        [
+          1629,
+          0,
+          543,
+          724
+        ]
+      ],
+      "durationsMs": [
+        1800,
+        100,
+        120,
+        240
+      ],
+      "sourceVersion": "1.1.1"
+    },
+    {
+      "id": "legacy_phone",
+      "label": "기존 월루",
+      "file": "assets/dealer/phone.png",
+      "sourceRect": [
+        0,
+        0,
+        543,
+        724
+      ],
+      "kind": "legacy_animation",
+      "frameRects": [
+        [
+          0,
+          0,
+          543,
+          724
+        ],
+        [
+          543,
+          0,
+          543,
+          724
+        ],
+        [
+          1086,
+          0,
+          543,
+          724
+        ]
+      ],
+      "durationsMs": [
+        950,
+        420,
+        700
+      ],
+      "sourceVersion": "1.1.1"
+    },
+    {
+      "id": "legacy_chair_spin",
+      "label": "기존 의자 돌기",
+      "file": "assets/dealer/chair_spin.png",
+      "sourceRect": [
+        0,
+        0,
+        543,
+        724
+      ],
+      "kind": "legacy_animation",
+      "frameRects": [
+        [
+          0,
+          0,
+          543,
+          724
+        ],
+        [
+          543,
+          0,
+          543,
+          724
+        ],
+        [
+          1086,
+          0,
+          543,
+          724
+        ],
+        [
+          1629,
+          0,
+          543,
+          724
+        ]
+      ],
+      "durationsMs": [
+        260,
+        260,
+        260,
+        260
+      ],
+      "sourceVersion": "1.1.1"
+    }
+  ],
+  "images": {
+    "assets/cardbacks_source.png": {
+      "width": 1536,
+      "height": 1024,
+      "mode": "RGBA",
+      "alpha": true,
+      "sha256": "52b8d0a71ed702c768e80e67bb040ce08fe86a8ba22f176042ec2605574538ef"
+    },
+    "assets/dealer_reactions_a.png": {
+      "width": 1246,
+      "height": 1263,
+      "mode": "RGBA",
+      "alpha": true,
+      "sha256": "294da1e1e51c472a79eb2d25cb53e12fef0efbe5a4ef1b2c6ffe2cff53ebbb58"
+    },
+    "assets/dealer_reactions_b.png": {
+      "width": 1247,
+      "height": 1261,
+      "mode": "RGBA",
+      "alpha": true,
+      "sha256": "929be0efe7bb2c60fac622c1d2725e8bab2dfcc443abb528311e4ebd4125d7bb"
+    },
+    "assets/dealer/chair_spin.png": {
+      "width": 2172,
+      "height": 724,
+      "mode": "RGBA",
+      "alpha": true,
+      "sha256": "fdb38af103b501a5699c9558f130d8c7804884143e5aa17bc6ca4fbe941a8b14"
+    },
+    "assets/dealer/idle.png": {
+      "width": 2172,
+      "height": 724,
+      "mode": "RGBA",
+      "alpha": true,
+      "sha256": "079e137322575468288a3eafb52b01ab2be19b4e35ac7fd3c4ad4e8c7a17c924"
+    },
+    "assets/dealer/phone.png": {
+      "width": 2172,
+      "height": 724,
+      "mode": "RGBA",
+      "alpha": true,
+      "sha256": "91ee9c41976224200830a1b17d4ef3cc54663a784ba7a8064b72e4ca6fd69574"
+    },
+    "assets/table_felt.png": {
+      "width": 1536,
+      "height": 1024,
+      "mode": "RGB",
+      "alpha": false,
+      "sha256": "6dadaab2a0bc366a5a7308b8490f14aed3bd9e9dbd4b68fe88e46511749570dc"
+    },
+    "assets/dealer/props/cosmetics.png": {
+      "width": 2172,
+      "height": 724,
+      "mode": "RGBA",
+      "alpha": true,
+      "sha256": "dd458f19e5c08095587bad6ebfa7cebb0cf9c3dc0f5a286dad00616223cdb27c"
+    },
+    "assets/sprites/coin-bar-stamp.png": {
+      "width": 1448,
+      "height": 1086,
+      "mode": "RGBA",
+      "alpha": true,
+      "sha256": "d17e7163055a6373dae53d6566d0896871ac4bc8e213cfa85e7eea337afd3a66"
+    },
+    "assets/sprites/vault-review.png": {
+      "width": 1774,
+      "height": 887,
+      "mode": "RGBA",
+      "alpha": true,
+      "sha256": "8a8e18a1e598ee44d1e9ea46ddc74cb679740a3ea537ac269735b984061a2821"
+    },
+    "assets/icons/gold-coin.png": {
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "alpha": true,
+      "sha256": "5ed3bc41ea7631d7f9d9fa48c7045f0176f974ce328e676e19d82aeb179cd901"
+    },
+    "assets/icons/gold-coin-stack.png": {
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "alpha": true,
+      "sha256": "7627c2c495934a083b47acd228cec336b098e59e9a131682efb91d4a73070661"
+    },
+    "assets/icons/gold-bar.png": {
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "alpha": true,
+      "sha256": "4cbc4af15f1c8a9dc86629d2900119243e9e22ddff492a94be79dcac63e9f95e"
+    },
+    "assets/icons/bond.png": {
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "alpha": true,
+      "sha256": "42439222c8f65aab2bd096d704088ba9b51c04dd8df62073200b4d260473b730"
+    },
+    "assets/icons/vault.png": {
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "alpha": true,
+      "sha256": "530e97ac92ab797f1f9873b48455cb658c4616b29ad42433eb6df6b6fd5e93ef"
+    },
+    "assets/icons/stamp.png": {
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "alpha": true,
+      "sha256": "8940ee222d835d9185b455bf813c8925610f1798ff138bf7e3bc4ef86bd7e9b1"
+    }
+  },
+  "notes": [
+    "Pose sheets are event poses, not animation frames.",
+    "New 4-frame scenes use 120/120/150/320ms playback and return to idle pose; reduced motion displays frame 3.",
+    "Wearable anchors for 4-frame scenes are fitted per frame and hidden when occluded or tilted.",
+    "Card backs require rounded corner clipping."
+  ]
+}

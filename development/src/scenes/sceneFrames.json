@@ -1,0 +1,38 @@
+{
+  "MOB_COMEBACK": [
+    {
+      "src": "./assets/scenes/MOB_COMEBACK/frame_01.webp",
+      "durationMs": 330
+    },
+    {
+      "src": "./assets/scenes/MOB_COMEBACK/frame_02.webp",
+      "durationMs": 240
+    },
+    {
+      "src": "./assets/scenes/MOB_COMEBACK/frame_03.webp",
+      "durationMs": 560
+    },
+    {
+      "src": "./assets/scenes/MOB_COMEBACK/frame_04.webp",
+      "durationMs": 850
+    }
+  ],
+  "ANOKO_GOLD_BAR": [
+    {
+      "src": "./assets/scenes/ANOKO_GOLD_BAR/frame_01.webp",
+      "durationMs": 520
+    },
+    {
+      "src": "./assets/scenes/ANOKO_GOLD_BAR/frame_02.webp",
+      "durationMs": 220
+    },
+    {
+      "src": "./assets/scenes/ANOKO_GOLD_BAR/frame_03.webp",
+      "durationMs": 130
+    },
+    {
+      "src": "./assets/scenes/ANOKO_GOLD_BAR/frame_04.webp",
+      "durationMs": 900
+    }
+  ]
+}
